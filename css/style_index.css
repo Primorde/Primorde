@@ -509,7 +509,7 @@ main ul,
 
 .section_redes_sociais {
     padding-top: 4vw;
-    margin-bottom: 5vw;
+    margin-bottom: 10vw;
 }
 
 .section_redes_sociais .subtitulo_redes_sociais {
@@ -523,6 +523,7 @@ main ul,
 footer {
     background: #000;
     width: 100%;
+   margin-top: 8vw;
 }
 
 footer .copyright {
