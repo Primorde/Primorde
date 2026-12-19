@@ -719,4 +719,40 @@ window.addEventListener("load", function () {
             resizeFinalTimeout = null;
         }, INTERVALO_FINAL_RESIZE);
     });
+
+/* ### CUPOM DE DESCONTO ### */
+
+const cupom = document.getElementById("cupomDesconto");
+const fecharCupom = document.getElementById("fecharCupom");
+
+cupom.addEventListener("click", async function (event) {
+
+    if (event.target === fecharCupom) return;
+
+    try {
+        await navigator.clipboard.writeText("DESC10%NATAL");
+
+        const codigo = cupom.querySelector(".cupom-codigo");
+        codigo.textContent = "CUPOM COPIADO! REDIRECIONANDO...";
+
+        setTimeout(() => {
+            const telefone = "5573999868244";
+
+            const mensagem = "Olá! Quero resgatar meu cupom de desconto de: #DESC10%NATAL";
+
+            const url = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
+
+            window.location.href = url;
+
+        }, 3000);
+
+    } catch (erro) {
+        alert("Não foi possível copiar o cupom.");
+    }
+});
+
+fecharCupom.addEventListener("click", function (event) {
+    event.stopPropagation();
+    cupom.style.display = "none";
+});
 });
