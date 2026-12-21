@@ -355,7 +355,7 @@ main ul,
     margin: 5vw 0 3vw 6%;
 }
 
-.section_servicos .texto_servicos{
+.section_servicos .texto_servicos, .section_produtos .texto_servicos{
     margin-top: 2.6vw;
 }
 
