@@ -273,6 +273,7 @@ window.addEventListener("load", function () {
         carrosseisTexto: selecionar(
             ".section_servicos .catalogo_servicos, " +
             ".section_servicos .texto_servicos, " +
+            ".section_produtos .texto_servicos, " +
             ".carrossel_produtos, " +
             ".catalogo_avaliacao, " +
             ".section_avaliacao .texto_avaliacao, " +
