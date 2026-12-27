@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -49,11 +50,16 @@
     <lastmod>2026-11-06</lastmod>
   </url>
 
-  <!-- 9. Galeria -->
-
+  <!-- 9. Galeria de serviços e equipamentos -->
   <url>
     <loc>https://primorde.com.br/galeria-servicos-equipamentos-primorde.html</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+
+  <!-- 10. Central de Conteúdos Primorde -->
+  <url>
+    <loc>https://primorde.com.br/central-de-conteudos-primorde.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 
 </urlset>
