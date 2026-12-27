@@ -55,7 +55,90 @@
     }
 }
 
-/* CUPOM FLUTUANTE — regras gerais para todas as telas */
+
+/* =========================================
+   GALERIA DE IMAGENS - PRIMORDE
+   ========================================= */
+
+
+/* GALERIA DE IMAGENS - SECTION SERVICOS */
+
+.section_servicos .galeria-imagens {
+    width: 100%;
+    max-width: 100%;
+    margin: 25px 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section_servicos .galeria-imagens *,
+.section_servicos .galeria-imagens *::before,
+.section_servicos .galeria-imagens *::after {
+    box-sizing: border-box;
+}
+
+.section_servicos .galeria-imagens-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+.section_servicos .galeria-imagens-item {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.section_servicos .galeria-imagens-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* TELAS MÉDIAS */
+@media (max-width: 1100px) {
+    .section_servicos .galeria-imagens-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* TABLETS */
+@media (max-width: 850px) {
+    .section_servicos .galeria-imagens-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 550px) {
+    .section_servicos .galeria-imagens {
+        margin: 20px 0;
+    }
+
+    .section_servicos .galeria-imagens-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+
+/* TELAS MUITO ESTREITAS */
+@media (max-width: 340px) {
+    .section_servicos .galeria-imagens-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =======================================================================
+   CUPOM FLUTUANTE — regras gerais para todas as telas 
+   ======================================================================= */
+
 .cupom-flutuante {
     position: fixed;
     right: 24px;
@@ -179,3 +262,5 @@
         font-size: 14px;
     }
 }
+
+
