@@ -731,7 +731,7 @@ cupom.addEventListener("click", async function (event) {
     if (event.target === fecharCupom) return;
 
     try {
-        await navigator.clipboard.writeText("DESC10%NATAL");
+        await navigator.clipboard.writeText("ANO27PRIMORDE10");
 
         const codigo = cupom.querySelector(".cupom-codigo");
         codigo.textContent = "CUPOM COPIADO! REDIRECIONANDO...";
@@ -739,7 +739,7 @@ cupom.addEventListener("click", async function (event) {
         setTimeout(() => {
             const telefone = "5573999868244";
 
-            const mensagem = "Olá! Quero resgatar meu cupom de desconto de: #DESC10%NATAL";
+            const mensagem = "Olá! Quero resgatar meu cupom de desconto de: #ANO27PRIMORDE10";
 
             const url = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
 
