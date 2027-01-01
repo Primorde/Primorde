@@ -43,28 +43,34 @@
     <lastmod>2026-11-06</lastmod>
   </url>
 
-  <!-- 7.1 Eletricista -->
+  <!-- 8 Eletricista -->
   <url>
     <loc>https://primorde.com.br/eletricista-em-teixeira-de-freitas-regiao.html</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
 
-  <!-- 8. Instalações hidráulicas -->
+  <!-- 9. Instalações hidráulicas -->
   <url>
     <loc>https://primorde.com.br/hidraulica-em-teixeira-de-freitas-regiao.html</loc>
     <lastmod>2026-11-06</lastmod>
   </url>
 
-  <!-- 9. Galeria de serviços e equipamentos -->
+  <!-- 10. Galeria de serviços e equipamentos -->
   <url>
     <loc>https://primorde.com.br/galeria-servicos-equipamentos-primorde.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
 
-  <!-- 10. Central de Conteúdos Primorde -->
+  <!-- 11. Central de Conteúdos Primorde -->
   <url>
     <loc>https://primorde.com.br/central-de-conteudos-primorde.html</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+
+<!-- 12. Redes Sociais Primorde -->
+  <url>
+    <loc>https://primorde.com.br/redes-sociais-primorde.html</loc>
+    <lastmod>2026-01-01</lastmod>
   </url>
 
 </urlset>
